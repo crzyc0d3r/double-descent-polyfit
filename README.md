@@ -1,4 +1,4 @@
-# double-descent-polyfit
+# Double descent in polynomial regression
 
 A minimal, self-contained demonstration of the **double descent phenomenon**
 using nothing but polynomial regression.
@@ -16,30 +16,32 @@ picks a well-behaved solution among all the interpolating ones.
 This repo shows the whole effect in seconds, no neural network required:
 
 1. Create a small dummy dataset of size `n` (noisy sine).
-2. Fit polynomial regressions of degree `m = 1 .. M` with `M > n`, using the
+2. Fit polynomial regressions of degree $`m=1,\dots,M`$ with `M > n`, using the
    **minimum-norm** least-squares solution (what `numpy.linalg.lstsq` returns
    for underdetermined systems — this is the implicit regularizer that makes
    the second descent appear).
 3. Plot train and test MSE against `m`, averaged over several random datasets.
 
 The output plot shows: training loss marching to zero, test loss falling then
-spiking as `m` approaches the interpolation threshold (`m = n - 1`), and then
+spiking as `m` approaches the interpolation threshold ($`m=n-1`$), and then
 descending again in the overparameterized regime. With the defaults (`n=25`,
 degrees up to 300) the second descent doesn't just recover — it drops *below*
 the best classic-regime test loss (~0.32 at `m=300` vs. ~0.46 at `m=5`,
 against a noise floor of 0.0625): more capacity beyond interpolation
 generalizes better here.
 
+![Double descent in polynomial regression workflow from Noisy sine samples to Compare the curves around the interpolation threshold](docs/architecture.svg)
+
 ## Code map
 
 | File | Responsibility |
 | --- | --- |
-| `double_descent.py` | Everything: data generation (`make_data`), min-norm fitting over Legendre features (`fit_min_norm`), the degree sweep with trial averaging (`run`), and the CLI/plotting (`main`). |
-| `requirements.txt` | numpy + matplotlib. |
+| [`double_descent.py`](double_descent.py) | Everything: data generation (`make_data`), min-norm fitting over Legendre features (`fit_min_norm`), the degree sweep with trial averaging (`run`), and the CLI/plotting (`main`). |
+| [`requirements.txt`](requirements.txt) | numpy + matplotlib. |
 
 Legendre features (`numpy.polynomial.legendre.legvander`) are used instead of
-raw powers `x^k` purely for numerical conditioning at high degree; the
-phenomenon is the same.
+raw powers $`x^k`$ for numerical conditioning at high degree. The choice of
+basis also affects which interpolating polynomial has minimum coefficient norm.
 
 ## Run it
 

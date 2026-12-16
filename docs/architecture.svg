@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="415" height="665" viewBox="0 0 415 665" role="img" aria-labelledby="title description">
+  <title id="title">Double descent in polynomial regression workflow from Noisy sine samples to Compare the curves around the interpolation threshold</title>
+  <desc id="description">Noisy sine samples → Increase polynomial degree from 1 past the sample count. Increase polynomial degree from 1 past the sample count → Fit minimum-norm least squares. Fit minimum-norm least squares → Training loss. Fit minimum-norm least squares → Test loss. Training loss → Compare the curves around the interpolation threshold. Test loss → Compare the curves around the interpolation threshold.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-bars" class="glyph"><path d="M7 5v36h36M15 32v-9m11 9V9m11 23V17" stroke-width="4"/></g>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+    <g id="i-rank" class="glyph"><path d="M6 9h36M6 24h26M6 39h15" stroke-width="6"/></g>
+    <g id="i-scale" class="glyph"><path d="M24 5v36m-10 1h20M6 12h36M10 12 2 29q8 10 16 0Zm28 0-8 17q8 10 16 0ZM2 29h16m12 0h16"/></g>
+    <g id="i-tune" class="glyph"><path d="M5 10h21m10 0h7M5 24h7m10 0h21M5 38h19m10 0h9"/><circle cx="31" cy="10" r="5"/><circle cx="17" cy="24" r="5"/><circle cx="29" cy="38" r="5"/></g>
+  </defs>
+  <rect x="1" y="1" width="413" height="663" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M190,68.4 C190,77.66 190,88.1 190,98.71" class="edge-bg"/><path d="M190,68.4 C190,77.66 190,88.1 190,98.71" class="edge"/><polygon class="arrow" points="193.6,98.43 190,108.73 186.39,98.43"/></g>
+    <g class="gray"><path d="M190,235.21 C190,245.37 190,255.83 190,265.73" class="edge-bg"/><path d="M190,235.21 C190,245.37 190,255.83 190,265.73" class="edge"/><polygon class="arrow" points="193.6,265.51 190,275.81 186.39,265.51"/></g>
+    <g class="gray"><path d="M158.51,356.33 C149.46,367.05 139.51,378.85 130.16,389.93" class="edge-bg"/><path d="M158.51,356.33 C149.46,367.05 139.51,378.85 130.16,389.93" class="edge"/><polygon class="arrow" points="133,392.16 123.6,397.71 127.48,387.51"/></g>
+    <g class="gray"><path d="M221.82,356.33 C230.95,367.05 241.01,378.85 250.45,389.93" class="edge-bg"/><path d="M221.82,356.33 C230.95,367.05 241.01,378.85 250.45,389.93" class="edge"/><polygon class="arrow" points="253.16,387.55 257.09,397.73 247.67,392.22"/></g>
+    <g class="gray"><path d="M118.48,469.23 C126.4,479.55 135.37,491.25 144.23,502.8" class="edge-bg"/><path d="M118.48,469.23 C126.4,479.55 135.37,491.25 144.23,502.8" class="edge"/><polygon class="arrow" points="146.84,500.28 150.24,510.65 141.12,504.67"/></g>
+    <g class="gray"><path d="M262.25,469.23 C254.26,479.55 245.19,491.25 236.24,502.8" class="edge-bg"/><path d="M262.25,469.23 C254.26,479.55 245.19,491.25 236.24,502.8" class="edge"/><polygon class="arrow" points="239.31,504.72 230.15,510.66 233.61,500.31"/></g>
+    <g class="ink"><rect class="node" x="69.5" y="-0.01" width="241" height="68" rx="14"/><circle class="well" cx="100.5" cy="33.99" r="20"/><use xlink:href="#i-grid" transform="translate(87.3,20.79) scale(.55)"/><text x="211" y="39.99" class="main">Noisy sine samples</text></g>
+    <g class="green"><rect class="node" x="53" y="112.99" width="274" height="122" rx="14"/><circle class="well" cx="84" cy="173.99" r="20"/><use xlink:href="#i-rank" transform="translate(70.8,160.79) scale(.55)"/><text x="211" y="145.49" class="main">Increase polynomial</text><text x="211" y="168.49" class="main">degree</text><text x="211" y="191.49" class="sub">from 1 past the sample</text><text x="211" y="214.49" class="sub">count</text></g>
+    <g class="violet"><rect class="node" x="47" y="279.99" width="286" height="76" rx="14"/><circle class="well" cx="78" cy="317.99" r="20"/><use xlink:href="#i-tune" transform="translate(64.8,304.79) scale(.55)"/><text x="211" y="312.49" class="main">Fit minimum-norm least</text><text x="211" y="335.49" class="main">squares</text></g>
+    <g class="green"><rect class="node" x="-0" y="400.99" width="186" height="68" rx="14"/><circle class="well" cx="31" cy="434.99" r="20"/><use xlink:href="#i-bars" transform="translate(17.8,421.79) scale(.55)"/><text x="114" y="440.99" class="main">Training loss</text></g>
+    <g class="green"><rect class="node" x="213" y="400.99" width="150" height="68" rx="14"/><circle class="well" cx="244" cy="434.99" r="20"/><use xlink:href="#i-bars" transform="translate(230.8,421.79) scale(.55)"/><text x="309" y="440.99" class="main">Test loss</text></g>
+    <g class="ink"><rect class="node" x="45" y="513.99" width="290" height="99" rx="14"/><circle class="well" cx="76" cy="563.49" r="20"/><use xlink:href="#i-scale" transform="translate(62.8,550.29) scale(.55)"/><text x="211" y="546.49" class="main">Compare the curves</text><text x="211" y="569.49" class="main">around the interpolation</text><text x="211" y="592.49" class="main">threshold</text></g>
+  </g>
+</svg>

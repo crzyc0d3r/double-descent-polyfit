@@ -15,8 +15,8 @@ picks a well-behaved solution among all the interpolating ones.
 
 This repo shows the whole effect in seconds, no neural network required:
 
-1. Create a small dummy dataset of size `n` (noisy sine).
-2. Fit polynomial regressions of degree $`m=1,\dots,M`$ with `M > n`, using the
+1. Create a small dummy dataset of size $`n`$ (noisy sine).
+2. Fit polynomial regressions of degree $`m=1,\dots,M`$ with $`n`$ smaller than $`M`$, using the
    **minimum-norm** least-squares solution (what `numpy.linalg.lstsq` returns
    for underdetermined systems — this is the implicit regularizer that makes
    the second descent appear).
